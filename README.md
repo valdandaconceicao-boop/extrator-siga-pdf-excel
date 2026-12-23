@@ -50,3 +50,8 @@ Tudo roda **localmente, no navegador**. O arquivo não é enviado para servidor 
 
 Valdan da Conceição de França — desenvolvedor.
 Site: https://valdandaconceicao-boop.github.io/
+
+## Histórico de versões
+
+- **V36 (23/12/2026)** — correção na fronteira descrição × armazém: quando a descrição é longa e o número do armazém vem colado nela no PDF (ex.: descrição terminando em número), o armazém agora é recuperado em vez de vir vazio. Linhas normais não são alteradas.
+- **V35** — versão anterior, base da documentação.
