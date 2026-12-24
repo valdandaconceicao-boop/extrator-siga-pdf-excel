@@ -32,7 +32,18 @@ Antes de exportar, o sistema audita a base extraída:
 
 O que precisa de ciência aparece sinalizado. Nada é apagado escondido: a tabela continua disponível para conferência.
 
-## 5. Exportação
+## 5. Situação do prazo (relatório de documentos)
+
+Um dos formatos — o relatório de documentos com data de previsão e status — ganha uma leitura de prazo automática:
+
+- o sistema reconhece esse formato pela **estrutura do conteúdo** (blocos de documento com cliente, data de previsão e status), nunca pelo nome do arquivo;
+- cada registro é classificado contra a data de referência do próprio relatório: **vencido** (previsão passou e segue pendente), **próximo a vencer** (hoje até 3 dias) ou **no prazo**; concluído e sem data ficam neutros;
+- a classificação vira coluna na tabela, com cor (vermelho, amarelo, verde), resumo de contadores e filtros rápidos;
+- nos outros formatos, nada disso aparece: a saída continua a mesma de sempre.
+
+Exemplo fictício: documento 2001, previsão 10/01/2027, status pendente, relatório de 12/01/2027 → "Vencido há 2 dias".
+
+## 6. Exportação
 
 - **Excel:** arquivo com abas — dados extraídos, dashboard de indicadores e duplicidades — gerado com ExcelJS.
 - **CSV:** arquivo simples, para importar em outro sistema.

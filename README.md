@@ -23,6 +23,7 @@ Você arrasta o relatório para a página e o sistema faz o resto, em quatro pas
 - Reconhece **vários formatos de relatório** do mesmo sistema.
 - **OCR local** como reserva quando o PDF não tem texto selecionável.
 - Tabela de conferência com busca, antes de exportar.
+- **Situação do prazo** no relatório de documentos com data de previsão: coluna que classifica cada registro em vencido, próximo a vencer ou no prazo, com cor na prévia e no Excel e filtros rápidos (detalhes no histórico, V38).
 - **Auditoria de qualidade**: duplicidade por etiqueta/selo e por número de série, divergências e itens sem cliente/local.
 - Exportação em **Excel com várias abas** (dados extraídos, dashboard, duplicidades) e em **CSV**.
 - Mensagens de erro em linguagem simples, dizendo o que fazer: dividir o PDF, reexportar em TXT, enviar o arquivo original etc.
@@ -53,5 +54,8 @@ Site: https://valdandaconceicao-boop.github.io/
 
 ## Histórico de versões
 
+- **V39 (24/12/2026)** — limpeza da tela de prazo: removido o botão redundante de ordenação ("vencidos primeiro"), mantidos só os filtros rápidos (Todos / Só vencidos / Só próximos / Só no prazo); filtros corrigidos e provados clicando um a um.
+- **V38 (24/12/2026)** — sistema de prazo, **só no relatório de documentos com data de previsão**: coluna nova "Situação do prazo" ao lado da data prevista — 🔴 vencido (previsão passou e o registro segue pendente), 🟡 próximo a vencer (hoje até 3 dias), 🟢 no prazo; registro concluído e registro sem data ficam neutros, sem inventar data. A cor aparece na prévia da tela **e** na planilha Excel exportada, com resumo de contadores no topo e filtros rápidos. A referência é a data do próprio relatório. A detecção é pelo **conteúdo/estrutura** do documento, nunca pelo nome do arquivo: relatório de outro formato — mesmo com título parecido — continua saindo como antes, sem coluna de prazo.
+- **V37 (24/12/2026)** — correção do registro partido na virada de página: quando um registro começa no fim de uma página e continua no topo da seguinte, ele agora é remontado como um registro só, completo. O cabeçalho de cada página é ignorado sem fechar o registro aberto, e rótulos colados no valor (ex.: "Emissao02/01/2027", sem dois-pontos) são recuperados em vez de se perderem.
 - **V36 (23/12/2026)** — correção na fronteira descrição × armazém: quando a descrição é longa e o número do armazém vem colado nela no PDF (ex.: descrição terminando em número), o armazém agora é recuperado em vez de vir vazio. Linhas normais não são alteradas.
 - **V35** — versão anterior, base da documentação.
