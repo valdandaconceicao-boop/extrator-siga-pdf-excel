@@ -1,16 +1,16 @@
 # Extrator SIGA — PDF/TXT → Excel
 
-Sistema que eu criei para transformar relatório em **PDF ou TXT** em planilha **Excel/CSV organizada**, rodando **100% no navegador** — nenhum dado sai do computador de quem usa.
+Aplicação que extrai informações de relatórios em **PDF ou TXT**, compreende os campos e preenche tabela organizada para exportação em **Excel/CSV**, com execução **100% no navegador** — nenhum dado sai do computador.
 
-> **Referência de portfólio.** Este repositório documenta o sistema, o problema que ele resolve e como ele funciona. Os exemplos aqui usam somente dados fictícios. O arquivo executável é um HTML único de uso interno e não é publicado aqui sem uma versão limpa, sem marcação interna.
+> **Referência de portfólio.** Este repositório documenta a aplicação, o problema atendido e o funcionamento. Os exemplos utilizam somente dados fictícios. O executável não é publicado neste repositório.
 
 ## O problema
 
-Relatório de sistema costuma sair em PDF: bonito para ler, péssimo para trabalhar. Para filtrar, somar, conferir duplicidade ou cruzar com outra base, alguém tinha que copiar linha por linha para uma planilha — horas de trabalho manual e erro de digitação no caminho.
+Relatórios em PDF são adequados para leitura, mas pouco eficientes para análise. Filtrar, somar, conferir duplicidades ou cruzar bases exigia cópia manual linha por linha para uma planilha, com tempo elevado e risco de erro de digitação.
 
 ## A solução
 
-Você arrasta o relatório para a página e o sistema faz o resto, em quatro passos:
+O fluxo de uso possui quatro etapas:
 
 1. **Importe** — arraste o PDF ou TXT do relatório para a área indicada.
 2. **Detecta** — o sistema reconhece o formato do relatório e lê os registros. Se o PDF for imagem (sem texto selecionável), ele tenta leitura por OCR local.
@@ -31,7 +31,7 @@ Você arrasta o relatório para a página e o sistema faz o resto, em quatro pas
 
 ## Privacidade
 
-Tudo roda **localmente, no navegador**. O arquivo não é enviado para servidor nenhum, não precisa de login e não guarda cópia dos dados. Fechou a aba, acabou.
+O processamento ocorre **localmente, no navegador**. O arquivo não é enviado a servidor, não exige login e nenhuma cópia dos dados é armazenada.
 
 ## Tecnologias
 
